@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<!-- saved from url=(0063)https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/ -->
+<html lang="uk"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduSpace — освітня платформа пошуку репетиторів</title>
+    <meta name="description" content="Знайди свого репетитора: математика, українська мова, англійська, фізика, підготовка до НМТ. Каталог викладачів з фільтрами, кабінети учня та викладача.">
+    <link rel="icon" type="image/png" href="./EduSpace — освітня платформа пошуку репетиторів2_files/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <link href="./EduSpace — освітня платформа пошуку репетиторів2_files/css2" rel="stylesheet">
+    <link rel="stylesheet" href="./EduSpace — освітня платформа пошуку репетиторів2_files/base.css">
+    <link rel="stylesheet" href="./EduSpace — освітня платформа пошуку репетиторів2_files/extra.css">
+  </head>
+  <body style="">
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#hero" class="logo" data-nav="" aria-label="EduSpace — на головну">
+          <img class="logo__img" src="./EduSpace — освітня платформа пошуку репетиторів2_files/logo.png" alt="" width="42" height="42">
+          Edu<span>Space</span>
+        </a>
+        <nav class="nav" id="nav" aria-label="Головна навігація">
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#hero" data-nav="">Головна</a>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#catalog" data-view-link="catalog">Каталог</a>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#subjects" data-nav="">Предмети</a>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#grades" data-nav="">Класи</a>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#tutors" data-nav="">Репетитори</a>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#reviews" data-nav="">Відгуки</a>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#about" data-nav="">Про нас</a>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#contacts" data-nav="">Контакти</a>
+          <div class="nav__actions">
+            <button type="button" class="btn btn--ghost btn--sm nav__cabinet" id="navCabinet" data-view-link="cabinet" aria-current="page"><span class="avatar" aria-hidden="true">ОП</span>Мій кабінет</button>
+            <button type="button" class="btn btn--accent btn--sm nav__cta" data-open-booking="">Знайти репетитора</button>
+          </div>
+        </nav>
+        <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <div id="homeView" hidden="">
+        <!-- HERO -->
+        <section class="hero" id="hero">
+          <div class="container hero__inner">
+            <div class="hero__content reveal reveal--visible">
+              <span class="hero__badge">Навчання онлайн та офлайн по всій Україні</span>
+              <h1>Навчайся легко — <span class="text-gradient">досягай більшого!</span></h1>
+              <p class="hero__subtitle">Знайди свого репетитора та відкрий нові можливості для навчання. Індивідуальні заняття з найкращими викладачами.</p>
+              <div class="hero__actions">
+                <button class="btn btn--accent btn--lg" data-open-booking="">Знайти репетитора</button>
+                <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#subjects" class="btn btn--ghost btn--lg" data-nav="">Переглянути предмети</a>
+              </div>
+              <ul class="hero__perks">
+                <li><span class="perk-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></span>Індивідуальний підхід</li>
+                <li><span class="perk-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg></span>Досвідчені викладачі</li>
+                <li><span class="perk-icon"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg></span>Зручне онлайн-навчання</li>
+              </ul>
+            </div>
+            <div class="hero__media reveal reveal--visible">
+              <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t5303542.jpg" alt="Учень бере участь в онлайн-занятті з репетитором" loading="eager">
+              <div class="hero__stat-card">
+                <strong>12 400+</strong>
+                <span>успішних учнів</span>
+              </div>
+              <div class="hero__rating-card">
+                <div class="stars" aria-hidden="true">★★★★★</div>
+                <span>4.9 — середня оцінка репетиторів</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- HOW IT WORKS -->
+        <section class="how section" id="how">
+          <div class="container">
+            <div class="section-head reveal reveal--visible">
+              <span class="section-tag">Як це працює</span>
+              <h2>Чотири прості кроки до першого заняття</h2>
+              <p>Від вибору класу до запису — усе займає кілька хвилин.</p>
+            </div>
+            <div class="steps">
+              <div class="step-card reveal reveal--visible">
+                <span class="step-card__num">01</span>
+                <span class="step-card__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h20v6a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6V3z" transform="translate(0 3)"></path><path d="M12 12v9M8 21h8"></path></svg></span>
+                <h3>Обери свій клас</h3>
+                <p>Початкова, середня чи старша школа — ми підберемо програму під ваш рівень.</p>
+              </div>
+              <div class="step-card reveal reveal--visible">
+                <span class="step-card__num">02</span>
+                <span class="step-card__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path></svg></span>
+                <h3>Виберіть предмет</h3>
+                <p>Математика, мови, природничі науки або підготовка до НМТ — обирайте потрібне.</p>
+              </div>
+              <div class="step-card reveal reveal--visible">
+                <span class="step-card__num">03</span>
+                <span class="step-card__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></span>
+                <h3>Знайдіть репетитора</h3>
+                <p>Порівнюйте досвід, рейтинг та ціни. Читайте відгуки реальних учнів.</p>
+              </div>
+              <div class="step-card reveal reveal--visible">
+                <span class="step-card__num">04</span>
+                <span class="step-card__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"></path><path d="M22 2 15 22l-4-9-9-4 20-7z"></path></svg></span>
+                <h3>Залиште заявку</h3>
+                <p>Заповніть коротку форму — наш менеджер зв'яжеться з вами та підтвердить заняття.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- GRADES -->
+        <section class="grades section section--tinted" id="grades">
+          <div class="container">
+            <div class="section-head reveal reveal--visible">
+              <span class="section-tag">Вибір класу</span>
+              <h2>Навчання для кожної вікової групи</h2>
+              <p>Оберіть клас — і ми покажемо відповідні предмети та репетиторів.</p>
+            </div>
+            <div class="grade-cards" id="gradeCards">
+              <article class="grade-card reveal reveal--visible" data-grade-group="elementary">
+                <span class="grade-card__icon"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 8l10 5 10-5-10-5z"></path><path d="M6 10.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-5.5"></path></svg></span>
+                <h3>Початкова школа</h3>
+                <span class="grade-card__range">1–4 класи</span>
+                <ul class="grade-card__subjects">
+                  <li>Математика</li>
+                  <li>Українська мова</li>
+                  <li>Англійська мова</li>
+                  <li>Читання</li>
+                  <li>Природознавство</li>
+                </ul>
+                <button class="btn btn--outline" data-grade-group-btn="elementary">Обрати клас</button>
+              </article>
+              <article class="grade-card grade-card--featured reveal reveal--visible" data-grade-group="middle">
+                <span class="grade-card__badge">Найпопулярніше</span>
+                <span class="grade-card__icon"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6"></path><line x1="9" y1="13" x2="15" y2="13"></line><line x1="9" y1="17" x2="15" y2="17"></line></svg></span>
+                <h3>Середня школа</h3>
+                <span class="grade-card__range">5–9 класи</span>
+                <ul class="grade-card__subjects">
+                  <li>Математика</li>
+                  <li>Алгебра</li>
+                  <li>Геометрія</li>
+                  <li>Українська мова</li>
+                  <li>Англійська мова</li>
+                  <li>Історія України</li>
+                  <li>Біологія</li>
+                  <li>Фізика</li>
+                  <li>Хімія</li>
+                  <li>Географія</li>
+                </ul>
+                <button class="btn btn--accent" data-grade-group-btn="middle">Обрати клас</button>
+              </article>
+              <article class="grade-card reveal reveal--visible" data-grade-group="senior">
+                <span class="grade-card__icon"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4"></path><path d="M7 4h10v6a5 5 0 0 1-10 0V4z"></path><path d="M17 5h3a0 0 0 0 1 0 0v1a3 3 0 0 1-3 3M7 5H4a0 0 0 0 0 0 0v1a3 3 0 0 0 3 3"></path></svg></span>
+                <h3>Старша школа</h3>
+                <span class="grade-card__range">10–11 класи</span>
+                <ul class="grade-card__subjects">
+                  <li>Українська мова</li>
+                  <li>Математика</li>
+                  <li>Англійська мова</li>
+                  <li>Історія України</li>
+                  <li>Біологія</li>
+                  <li>Фізика</li>
+                  <li>Хімія</li>
+                  <li>Підготовка до НМТ</li>
+                </ul>
+                <button class="btn btn--outline" data-grade-group-btn="senior">Обрати клас</button>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- SUBJECTS -->
+        <section class="subjects section" id="subjects">
+          <div class="container">
+            <div class="section-head reveal reveal--visible">
+              <span class="section-tag">Каталог предметів</span>
+              <h2>Предмети, які ми викладаємо</h2>
+              <p>Оберіть предмет і знайдіть викладача, який підійде саме вам.</p>
+            </div>
+            <div class="filter-chips reveal reveal--visible" id="gradeFilter" role="group" aria-label="Фільтр предметів за класами">
+              <button class="chip chip--active" data-grade-filter="all">Усі класи</button>
+              <button class="chip" data-grade-filter="elementary">1–4 класи</button>
+              <button class="chip" data-grade-filter="middle">5–9 класи</button>
+              <button class="chip" data-grade-filter="senior">10–11 класи</button>
+            </div>
+            <div class="subject-grid" id="subjectGrid">
+      <article class="subject-card">
+        <div class="subject-card__top">
+          <span class="subject-card__icon">🔢</span>
+          <h3>Математика</h3>
+        </div>
+        <span class="subject-card__grades">1–4 класи · 5–9 класи · 10–11 класи</span>
+        <p>Логіка, задачі та впевненість у числах — від таблиці множення до складних рівнянь.</p>
+        <button class="btn btn--outline" data-subject-cta="Математика">Знайти викладача</button>
+      </article>
+      <article class="subject-card">
+        <div class="subject-card__top">
+          <span class="subject-card__icon">📘</span>
+          <h3>Українська мова</h3>
+        </div>
+        <span class="subject-card__grades">1–4 класи · 5–9 класи · 10–11 класи</span>
+        <p>Грамотність, правила, диктанти та твори — системна робота над мовою.</p>
+        <button class="btn btn--outline" data-subject-cta="Українська мова">Знайти викладача</button>
+      </article>
+      <article class="subject-card">
+        <div class="subject-card__top">
+          <span class="subject-card__icon">🇬🇧</span>
+          <h3>Англійська мова</h3>
+        </div>
+        <span class="subject-card__grades">1–4 класи · 5–9 класи · 10–11 класи</span>
+        <p>Розмовна практика, граматика та підготовка до іспитів з носієм мови.</p>
+        <button class="btn btn--outline" data-subject-cta="Англійська мова">Знайти викладача</button>
+      </article>
+      <article class="subject-card">
+        <div class="subject-card__top">
+          <span class="subject-card__icon">🏛️</span>
+          <h3>Історія України</h3>
+        </div>
+        <span class="subject-card__grades">5–9 класи · 10–11 класи</span>
+        <p>Хронологія подій, історичні постаті та підготовка до НМТ з історії.</p>
+        <button class="btn btn--outline" data-subject-cta="Історія України">Знайти викладача</button>
+      </article>
+      <article class="subject-card">
+        <div class="subject-card__top">
+          <span class="subject-card__icon">⚡</span>
+          <h3>Фізика</h3>
+        </div>
+        <span class="subject-card__grades">5–9 класи · 10–11 класи</span>
+        <p>Закони природи простими словами, розв'язування задач та лабораторні досліди.</p>
+        <button class="btn btn--outline" data-subject-cta="Фізика">Знайти викладача</button>
+      </article>
+      <article class="subject-card">
+        <div class="subject-card__top">
+          <span class="subject-card__icon">🧪</span>
+          <h3>Хімія</h3>
+        </div>
+        <span class="subject-card__grades">5–9 класи · 10–11 класи</span>
+        <p>Реакції, формули та задачі — хімія без страху і плутанини.</p>
+        <button class="btn btn--outline" data-subject-cta="Хімія">Знайти викладача</button>
+      </article>
+      <article class="subject-card">
+        <div class="subject-card__top">
+          <span class="subject-card__icon">🧬</span>
+          <h3>Біологія</h3>
+        </div>
+        <span class="subject-card__grades">5–9 класи · 10–11 класи</span>
+        <p>Будова організмів, екологія та підготовка до НМТ з біології.</p>
+        <button class="btn btn--outline" data-subject-cta="Біологія">Знайти викладача</button>
+      </article>
+      <article class="subject-card">
+        <div class="subject-card__top">
+          <span class="subject-card__icon">🌍</span>
+          <h3>Географія</h3>
+        </div>
+        <span class="subject-card__grades">5–9 класи · 10–11 класи</span>
+        <p>Країни, карти та природні процеси — географія на високий бал.</p>
+        <button class="btn btn--outline" data-subject-cta="Географія">Знайти викладача</button>
+      </article>
+      <article class="subject-card">
+        <div class="subject-card__top">
+          <span class="subject-card__icon">💻</span>
+          <h3>Інформатика</h3>
+        </div>
+        <span class="subject-card__grades">5–9 класи · 10–11 класи</span>
+        <p>Алгоритми, програмування та комп'ютерна грамотність з нуля.</p>
+        <button class="btn btn--outline" data-subject-cta="Інформатика">Знайти викладача</button>
+      </article></div>
+          </div>
+        </section>
+
+        <!-- TUTORS -->
+        <section class="tutors section section--tinted" id="tutors">
+          <div class="container">
+            <div class="section-head reveal reveal--visible">
+              <span class="section-tag">Каталог репетиторів</span>
+              <h2>Оберіть свого викладача</h2>
+              <p>Досвідчені викладачі з перевіреними відгуками та гнучким розкладом.</p>
+            </div>
+            <div class="tutor-filters card-panel reveal reveal--visible">
+              <div class="tutor-filters__field">
+                <label for="filterSubject">Предмет</label>
+                <select id="filterSubject"><option value="all">Усі предмети</option><option value="Математика">Математика</option><option value="Українська мова">Українська мова</option><option value="Англійська мова">Англійська мова</option><option value="Історія України">Історія України</option><option value="Фізика">Фізика</option><option value="Хімія">Хімія</option><option value="Біологія">Біологія</option><option value="Географія">Географія</option><option value="Інформатика">Інформатика</option></select>
+              </div>
+              <div class="tutor-filters__field">
+                <label for="filterGrade">Клас</label>
+                <select id="filterGrade">
+                  <option value="all">Усі класи</option>
+                  <option value="1-4">1–4 класи</option>
+                  <option value="5-9">5–9 класи</option>
+                  <option value="10-11">10–11 класи</option>
+                </select>
+              </div>
+              <div class="tutor-filters__field">
+                <label for="filterPrice">Ціна за заняття</label>
+                <select id="filterPrice">
+                  <option value="all">Будь-яка</option>
+                  <option value="0-400">до 400 ₴</option>
+                  <option value="400-600">400–600 ₴</option>
+                  <option value="600-9999">від 600 ₴</option>
+                </select>
+              </div>
+              <div class="tutor-filters__field">
+                <label for="filterRating">Рейтинг</label>
+                <select id="filterRating">
+                  <option value="all">Будь-який</option>
+                  <option value="4.5">від 4.5</option>
+                  <option value="4.8">від 4.8</option>
+                </select>
+              </div>
+              <div class="tutor-filters__field">
+                <label for="sortTutors">Сортування</label>
+                <select id="sortTutors">
+                  <option value="default">За замовчуванням</option>
+                  <option value="price-asc">Спочатку найдешевші</option>
+                  <option value="price-desc">Спочатку найдорожчі</option>
+                  <option value="rating">За рейтингом</option>
+                </select>
+              </div>
+            </div>
+            <div class="tutor-grid" id="tutorGrid">
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <div class="initials-photo" role="img" aria-label="Олена прокоп">ОП</div>
+      <span class="tutor-card__price">500 ₴ <small>/ заняття</small></span>
+      <span class="tutor-card__badge">Нова анкета</span>
+      <button class="fav-btn " data-fav="p-mx9c0qk5x65pl8" aria-pressed="false" aria-label="Додати до обраних: Олена прокоп"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Олена прокоп</h3>
+      <span class="tutor-card__subject">Математика</span>
+      <span class="tutor-card__exp">35 років досвіду · 1–4 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 10 учнів на занятті · Онлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__new">Новий викладач</span><small>ще немає відгуків</small></div>
+      <p class="tutor-card__desc">авапаппарпар</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="p-mx9c0qk5x65pl8">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Математика" data-booking-tutor="p-mx9c0qk5x65pl8">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t5905753.jpg" alt="Олена Коваленко — Математика" loading="lazy" class="">
+      <span class="tutor-card__price">550 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="1" aria-pressed="false" aria-label="Додати до обраних: Олена Коваленко"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Олена Коваленко</h3>
+      <span class="tutor-card__subject">Математика · Підготовка до НМТ</span>
+      <span class="tutor-card__exp">12 років досвіду · 5–11 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 4 учнів на занятті · Онлайн / Офлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>4.9</small></span><small>184 відгуків</small></div>
+      <p class="tutor-card__desc">Кандидат фізико-математичних наук, готує до НМТ на 180+ балів.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="1">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Математика" data-booking-tutor="1">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t8423069.jpg" alt="Ірина Шевченко — Українська мова" loading="lazy" class="">
+      <span class="tutor-card__price">450 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="2" aria-pressed="false" aria-label="Додати до обраних: Ірина Шевченко"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Ірина Шевченко</h3>
+      <span class="tutor-card__subject">Українська мова · Підготовка до НМТ</span>
+      <span class="tutor-card__exp">9 років досвіду · 4–11 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 6 учнів на занятті · Онлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>4.8</small></span><small>142 відгуків</small></div>
+      <p class="tutor-card__desc">Викладач-методист, експерт ЗНО з української мови та літератури.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="2">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Українська мова" data-booking-tutor="2">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t8197541.jpg" alt="Дмитро Бондаренко — Фізика" loading="lazy" class="">
+      <span class="tutor-card__price">620 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="3" aria-pressed="false" aria-label="Додати до обраних: Дмитро Бондаренко"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Дмитро Бондаренко</h3>
+      <span class="tutor-card__subject">Фізика · Математика</span>
+      <span class="tutor-card__exp">15 років досвіду · 7–11 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 3 учнів на занятті · Онлайн / Офлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>4.9</small></span><small>203 відгуків</small></div>
+      <p class="tutor-card__desc">Викладач фізики з досвідом роботи в університеті, любить наочні експерименти.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="3">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Фізика" data-booking-tutor="3">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t6981004.jpg" alt="Анна Ткаченко — Англійська мова" loading="lazy" class="">
+      <span class="tutor-card__price">500 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="4" aria-pressed="false" aria-label="Додати до обраних: Анна Ткаченко"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Анна Ткаченко</h3>
+      <span class="tutor-card__subject">Англійська мова</span>
+      <span class="tutor-card__exp">8 років досвіду · 1–11 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 8 учнів на занятті · Онлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>5.0</small></span><small>167 відгуків</small></div>
+      <p class="tutor-card__desc">Сертифікований викладач (CELTA), розмовний клуб та підготовка до іспитів.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="4">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Англійська мова" data-booking-tutor="4">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t8617973.jpg" alt="Сергій Мельник — Історія України" loading="lazy" class="">
+      <span class="tutor-card__price">480 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="5" aria-pressed="false" aria-label="Додати до обраних: Сергій Мельник"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Сергій Мельник</h3>
+      <span class="tutor-card__subject">Історія України · Підготовка до НМТ</span>
+      <span class="tutor-card__exp">11 років досвіду · 6–11 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 10 учнів на занятті · Онлайн / Офлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>4.7</small></span><small>98 відгуків</small></div>
+      <p class="tutor-card__desc">Історик, автор онлайн-курсу з підготовки до НМТ з історії України.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="5">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Історія України" data-booking-tutor="5">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t5186399.jpg" alt="Марина Лисенко — Хімія" loading="lazy" class="">
+      <span class="tutor-card__price">540 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="6" aria-pressed="false" aria-label="Додати до обраних: Марина Лисенко"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Марина Лисенко</h3>
+      <span class="tutor-card__subject">Хімія · Біологія</span>
+      <span class="tutor-card__exp">10 років досвіду · 7–11 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 2 учнів на занятті · Онлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>4.8</small></span><small>121 відгуків</small></div>
+      <p class="tutor-card__desc">Хімік-практик, пояснює складні реакції через повсякденні приклади.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="6">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Хімія" data-booking-tutor="6">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t6325958.jpg" alt="Олександр Гончар — Біологія" loading="lazy" class="">
+      <span class="tutor-card__price">560 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="7" aria-pressed="false" aria-label="Додати до обраних: Олександр Гончар"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Олександр Гончар</h3>
+      <span class="tutor-card__subject">Біологія · Підготовка до НМТ</span>
+      <span class="tutor-card__exp">13 років досвіду · 6–11 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 5 учнів на занятті · Онлайн / Офлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>4.9</small></span><small>156 відгуків</small></div>
+      <p class="tutor-card__desc">Біолог, наставник майбутніх медиків, готує до НМТ з біології.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="7">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Біологія" data-booking-tutor="7">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t5905899.jpg" alt="Вікторія Мороз — Математика" loading="lazy" class="">
+      <span class="tutor-card__price">380 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="8" aria-pressed="false" aria-label="Додати до обраних: Вікторія Мороз"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Вікторія Мороз</h3>
+      <span class="tutor-card__subject">Математика</span>
+      <span class="tutor-card__exp">7 років досвіду · 1–6 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Індивідуально (1 учень) · Офлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>4.8</small></span><small>89 відгуків</small></div>
+      <p class="tutor-card__desc">Спеціаліст з початкової освіти, навчає математики через гру.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="8">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Математика" data-booking-tutor="8">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t5212361.jpg" alt="Андрій Поліщук — Інформатика" loading="lazy" class="">
+      <span class="tutor-card__price">580 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="9" aria-pressed="false" aria-label="Додати до обраних: Андрій Поліщук"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Андрій Поліщук</h3>
+      <span class="tutor-card__subject">Інформатика · Математика</span>
+      <span class="tutor-card__exp">9 років досвіду · 5–11 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 4 учнів на занятті · Онлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>4.9</small></span><small>134 відгуків</small></div>
+      <p class="tutor-card__desc">Програміст-практик, навчає Python та основ алгоритміки з нуля.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="9">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Інформатика" data-booking-tutor="9">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t6981004.jpg" alt="Наталія Савченко — Українська мова" loading="lazy" class="">
+      <span class="tutor-card__price">420 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="10" aria-pressed="false" aria-label="Додати до обраних: Наталія Савченко"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Наталія Савченко</h3>
+      <span class="tutor-card__subject">Українська мова</span>
+      <span class="tutor-card__exp">14 років досвіду · 1–6 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Індивідуально (1 учень) · Онлайн / Офлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>5.0</small></span><small>178 відгуків</small></div>
+      <p class="tutor-card__desc">Логопед-практик і вчитель молодших класів, ставить мовлення та письмо.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="10">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Українська мова" data-booking-tutor="10">Записатися</button>
+      </div>
+    </div>
+  </article></div>
+            <p class="tutor-grid__empty" id="tutorGridEmpty" hidden="">За вашими параметрами нічого не знайдено. Спробуйте змінити фільтри.</p>
+            <div class="tutors__more">
+              <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#catalog" class="btn btn--outline btn--lg" data-view-link="catalog">Відкрити повний каталог з фільтрами</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about section" id="about">
+          <div class="container">
+            <div class="section-head reveal reveal--visible">
+              <span class="section-tag">Про нас</span>
+              <h2>Переваги EduSpace</h2>
+              <p>Ми поєднуємо сильних викладачів, зручну платформу та підтримку на кожному етапі навчання.</p>
+            </div>
+            <div class="advantages">
+              <div class="advantage reveal reveal--visible">
+                <span class="advantage__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg></span>
+                <h3>Перевірені викладачі</h3>
+                <p>Кожен репетитор проходить співбесіду та перевірку досвіду перед публікацією профілю.</p>
+              </div>
+              <div class="advantage reveal reveal--visible">
+                <span class="advantage__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg></span>
+                <h3>Індивідуальна програма</h3>
+                <p>Програма занять будується під цілі учня: підвищення оцінок, ЗНО чи впевненість у предметі.</p>
+              </div>
+              <div class="advantage reveal reveal--visible">
+                <span class="advantage__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></span>
+                <h3>Зручний вибір часу</h3>
+                <p>Заняття проходять у зручний для вас час — вдень, увечері або у вихідні.</p>
+              </div>
+              <div class="advantage reveal reveal--visible">
+                <span class="advantage__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg></span>
+                <h3>Навчання онлайн</h3>
+                <p>Займайтеся з будь-якого міста України у знайомому середовищі — потрібен лише ноутбук.</p>
+              </div>
+              <div class="advantage reveal reveal--visible">
+                <span class="advantage__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4M16 2v4"></path><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M8 14l3 3 5-6"></path></svg></span>
+                <h3>Підготовка до контрольних та НМТ</h3>
+                <p>Тренування на реальних тестах, розбір типових завдань і стратегія успішного складання.</p>
+              </div>
+              <div class="advantage reveal reveal--visible">
+                <span class="advantage__icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg></span>
+                <h3>Підтримка учнів і батьків</h3>
+                <p>Наш менеджер допомагає обрати репетитора та на зв'язку протягом усього навчання.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- REVIEWS -->
+        <section class="reviews section section--tinted" id="reviews">
+          <div class="container">
+            <div class="section-head reveal reveal--visible">
+              <span class="section-tag">Відгуки</span>
+              <h2>Що кажуть учні та батьки</h2>
+              <p>Нижче — демонстраційні приклади відгуків, щоб показати, як працює платформа.</p>
+            </div>
+            <div class="reviews-slider reveal reveal--visible" id="reviewsSlider">
+              <div class="reviews-track" id="reviewsTrack">
+  <div class="reviews-slide" data-slide-index="0">
+    <div class="review-card">
+      <img class="review-card__avatar" src="./EduSpace — освітня платформа пошуку репетиторів2_files/a774909.jpg" alt="Ольга Гриценко" loading="lazy">
+      <div>
+        <div class="review-card__head">
+          <span class="review-card__name">Ольга Гриценко</span>
+          <span class="review-card__subject">Алгебра</span>
+          <span class="review-card__stars">★★★★★</span>
+        </div>
+        <p class="review-card__text">«Син уже не вірив, що може підтягнути алгебру. Уже після місяця занять з Оленою Коваленко оцінка зросла з 6 до 10, а головне — він повірив у себе. Дякуємо EduSpace за зручний підбір!»</p>
+      </div>
+      <span class="review-card__note">Демонстраційний відгук — приклад відгуку клієнта EduSpace.</span>
+    </div>
+  </div>
+  <div class="reviews-slide reviews-slide--active" data-slide-index="1">
+    <div class="review-card">
+      <img class="review-card__avatar" src="./EduSpace — освітня платформа пошуку репетиторів2_files/a2379004.jpg" alt="Максим Кравчук" loading="lazy">
+      <div>
+        <div class="review-card__head">
+          <span class="review-card__name">Максим Кравчук</span>
+          <span class="review-card__subject">Історія України</span>
+          <span class="review-card__stars">★★★★★</span>
+        </div>
+        <p class="review-card__text">«Готувався до НМТ з історії тут. Заняття онлайн проходили жваво, багато тестів і розборів. Склав на 182 бали та вступив на юриста. Рекомендую всім старшокласникам!»</p>
+      </div>
+      <span class="review-card__note">Демонстраційний відгук — приклад відгуку клієнта EduSpace.</span>
+    </div>
+  </div>
+  <div class="reviews-slide" data-slide-index="2">
+    <div class="review-card">
+      <img class="review-card__avatar" src="./EduSpace — освітня платформа пошуку репетиторів2_files/a1239291.jpg" alt="Ірина Дяченко" loading="lazy">
+      <div>
+        <div class="review-card__head">
+          <span class="review-card__name">Ірина Дяченко</span>
+          <span class="review-card__subject">Англійська мова</span>
+          <span class="review-card__stars">★★★★★</span>
+        </div>
+        <p class="review-card__text">«Донька займається англійською онлайн уже другий рік. Формат зручний: не треба нікуди їхати, а викладач буквально тримає увагу дитини всю годину. Прогрес видно і в школі.»</p>
+      </div>
+      <span class="review-card__note">Демонстраційний відгук — приклад відгуку клієнта EduSpace.</span>
+    </div>
+  </div>
+  <div class="reviews-slide" data-slide-index="3">
+    <div class="review-card">
+      <img class="review-card__avatar" src="./EduSpace — освітня платформа пошуку репетиторів2_files/a91227.jpg" alt="Тарас Верба" loading="lazy">
+      <div>
+        <div class="review-card__head">
+          <span class="review-card__name">Тарас Верба</span>
+          <span class="review-card__subject">Фізика</span>
+          <span class="review-card__stars">★★★★☆</span>
+        </div>
+        <p class="review-card__text">«Шукали репетитора з фізики перед зимовою сесією. Менеджер EduSpace підібрав викладача за один день. Заняття структуровані, домашні завдання з розбором. Єдине — хотілося б більше слотів у вихідні.»</p>
+      </div>
+      <span class="review-card__note">Демонстраційний відгук — приклад відгуку клієнта EduSpace.</span>
+    </div>
+  </div>
+  <div class="reviews-slide" data-slide-index="4">
+    <div class="review-card">
+      <img class="review-card__avatar" src="./EduSpace — освітня платформа пошуку репетиторів2_files/a1130626.jpg" alt="Соломія Пасічна" loading="lazy">
+      <div>
+        <div class="review-card__head">
+          <span class="review-card__name">Соломія Пасічна</span>
+          <span class="review-card__subject">Біологія</span>
+          <span class="review-card__stars">★★★★★</span>
+        </div>
+        <p class="review-card__text">«Мрію про медичний, тому біологія — пріоритет. Займаюся з Олександром Гончаром: системний підхід, конспекти, тести. Тепер біологія — мій найсильніший предмет!»</p>
+      </div>
+      <span class="review-card__note">Демонстраційний відгук — приклад відгуку клієнта EduSpace.</span>
+    </div>
+  </div></div>
+              <div class="reviews-nav">
+                <button class="slider-btn" id="reviewsPrev" aria-label="Попередній відгук"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+                <div class="reviews-dots" id="reviewsDots"><button class="reviews-dots__dot" data-dot="0" aria-label="Відгук 1"></button><button class="reviews-dots__dot reviews-dots__dot--active" data-dot="1" aria-label="Відгук 2"></button><button class="reviews-dots__dot" data-dot="2" aria-label="Відгук 3"></button><button class="reviews-dots__dot" data-dot="3" aria-label="Відгук 4"></button><button class="reviews-dots__dot" data-dot="4" aria-label="Відгук 5"></button></div>
+                <button class="slider-btn" id="reviewsNext" aria-label="Наступний відгук"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq section" id="faq">
+          <div class="container container--narrow">
+            <div class="section-head reveal reveal--visible">
+              <span class="section-tag">FAQ</span>
+              <h2>Часті запитання</h2>
+              <p>Не знайшли відповідь? Напишіть нам — ми на зв'язку щодня.</p>
+            </div>
+            <div class="faq-list" id="faqList">
+  <div class="faq-item" data-faq-item="0">
+    <button class="faq-item__q" aria-expanded="false">
+      Як знайти репетитора?
+      <span class="faq-item__chevron"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+    </button>
+    <div class="faq-item__a"><div class="faq-item__a-inner">Оберіть свій клас у блоці «Вибір класу» або відкрийте каталог, відфільтруйте репетиторів за класом, предметами, ціною та кількістю учнів на занятті, а потім натисніть «Записатися». Якщо вагаєтеся — залиште заявку, і наш менеджер безкоштовно підбере викладача під ваші потреби.</div></div>
+  </div>
+  <div class="faq-item" data-faq-item="1">
+    <button class="faq-item__q" aria-expanded="false">
+      Скільки коштує одне заняття?
+      <span class="faq-item__chevron"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+    </button>
+    <div class="faq-item__a"><div class="faq-item__a-inner">Вартість заняття залежить від предмета, досвіду викладача та класу учня: у середньому від 380 до 620 грн за годину. Точну ціну вказано на картці кожного репетитора, а в каталозі можна задати власний діапазон ціни.</div></div>
+  </div>
+  <div class="faq-item" data-faq-item="2">
+    <button class="faq-item__q" aria-expanded="false">
+      Чи можна навчатися онлайн?
+      <span class="faq-item__chevron"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+    </button>
+    <div class="faq-item__a"><div class="faq-item__a-inner">Так, більшість занять проходять онлайн у відеоформаті з інтерактивною дошкою. Це так само ефективно, як очні заняття, і дозволяє вчитися з будь-якого міста України. Для окремих предметів можливий офлайн-формат за домовленістю.</div></div>
+  </div>
+  <div class="faq-item" data-faq-item="3">
+    <button class="faq-item__q" aria-expanded="false">
+      Як відбувається перше заняття?
+      <span class="faq-item__chevron"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+    </button>
+    <div class="faq-item__a"><div class="faq-item__a-inner">Перше заняття — знайомство: викладач визначає рівень учня, обговорює цілі та складає індивідуальний план. Після нього ви разом вирішуєте, з якою періодичністю проходитимуть заняття.</div></div>
+  </div>
+  <div class="faq-item" data-faq-item="4">
+    <button class="faq-item__q" aria-expanded="false">
+      Чи можна змінити репетитора?
+      <span class="faq-item__chevron"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+    </button>
+    <div class="faq-item__a"><div class="faq-item__a-inner">Звісно. Якщо викладач вам не підійшов, повідомте менеджера — ми безкоштовно запропонуємо іншого репетитора, доки не знайдемо ідеальний варіант.</div></div>
+  </div>
+  <div class="faq-item" data-faq-item="5">
+    <button class="faq-item__q" aria-expanded="false">
+      Я викладач. Як потрапити в каталог?
+      <span class="faq-item__chevron"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+    </button>
+    <div class="faq-item__a"><div class="faq-item__a-inner">Зареєструйтеся в кабінеті як викладач і заповніть анкету: предмети, класи, ціну за заняття та скільки учнів ви приймаєте на одному занятті. Анкета одразу з'явиться в каталозі, а заявки учнів надходитимуть у ваш кабінет.</div></div>
+  </div></div>
+          </div>
+        </section>
+
+        <!-- BOOKING FORM -->
+        <section class="booking section section--tinted" id="booking">
+          <div class="container">
+            <div class="booking__card reveal reveal--visible">
+              <div class="booking__info">
+                <span class="section-tag">Запис на заняття</span>
+                <h2>Залишіть заявку — і ми підберемо репетитора</h2>
+                <p>Заповніть коротку форму, і наш менеджер зв'яжеться з вами протягом робочого дня, щоб порадити викладача та узгодити перше заняття.</p>
+                <ul class="booking__points">
+                  <li>Перша консультація — безкоштовна</li>
+                  <li>Підбір репетитора під ваш клас і предмет</li>
+                  <li>Гнучкий графік: онлайн або офлайн</li>
+                </ul>
+              </div>
+              <form class="booking-form" id="bookingForm" novalidate="">
+                <div class="form-field">
+                  <label for="name">Ім'я *</label>
+                  <input type="text" id="name" name="name" placeholder="Ваше ім'я" required="">
+                  <span class="form-error" data-error-for="name"></span>
+                </div>
+                <div class="form-field">
+                  <label for="phone">Номер телефону *</label>
+                  <input type="tel" id="phone" name="phone" placeholder="+380 XX XXX XX XX" required="">
+                  <span class="form-error" data-error-for="phone"></span>
+                </div>
+                <div class="form-row">
+                  <div class="form-field">
+                    <label for="grade">Клас учня *</label>
+                    <select id="grade" name="grade" required="">
+                      <option value="">Оберіть клас</option>
+                      <option value="1">1 клас</option>
+                      <option value="2">2 клас</option>
+                      <option value="3">3 клас</option>
+                      <option value="4">4 клас</option>
+                      <option value="5">5 клас</option>
+                      <option value="6">6 клас</option>
+                      <option value="7">7 клас</option>
+                      <option value="8">8 клас</option>
+                      <option value="9">9 клас</option>
+                      <option value="10">10 клас</option>
+                      <option value="11">11 клас</option>
+                    </select>
+                    <span class="form-error" data-error-for="grade"></span>
+                  </div>
+                  <div class="form-field">
+                    <label for="subject">Предмет *</label>
+                    <select id="subject" name="subject" required="">
+                      <option value="">Оберіть предмет</option>
+                    <option value="Математика">Математика</option><option value="Українська мова">Українська мова</option><option value="Англійська мова">Англійська мова</option><option value="Історія України">Історія України</option><option value="Фізика">Фізика</option><option value="Хімія">Хімія</option><option value="Біологія">Біологія</option><option value="Географія">Географія</option><option value="Інформатика">Інформатика</option><option value="Підготовка до НМТ">Підготовка до НМТ</option></select>
+                    <span class="form-error" data-error-for="subject"></span>
+                  </div>
+                </div>
+                <div class="form-field">
+                  <label>Формат навчання *</label>
+                  <div class="format-toggle">
+                    <label class="format-option"><input type="radio" name="format" value="Онлайн" checked=""><span>Онлайн</span></label>
+                    <label class="format-option"><input type="radio" name="format" value="Офлайн"><span>Офлайн</span></label>
+                  </div>
+                </div>
+                <div class="form-field">
+                  <label for="comment">Коментар</label>
+                  <textarea id="comment" name="comment" rows="3" placeholder="Розкажіть про цілі навчання або зручний час занять"></textarea>
+                </div>
+                <button type="submit" class="btn btn--accent btn--lg btn--full">Відправити заявку</button>
+                <p class="form-success" id="formSuccess" hidden="">Дякуємо за заявку! Наш менеджер зв'яжеться з вами найближчим часом.</p>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- CATALOG VIEW -->
+      <div id="catalogView" hidden="">
+        <section class="page-top" aria-labelledby="catTitle">
+          <div class="container">
+            <nav class="breadcrumbs" aria-label="Навігаційний ланцюжок">
+              <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#hero" data-nav="" style="color:var(--blue-600);font-weight:600;text-decoration:none">Головна</a>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">Каталог</span>
+            </nav>
+            <div class="page-top__inner">
+              <div>
+                <span class="section-tag">Каталог репетиторів</span>
+                <h1 id="catTitle">Знайдіть викладача під свої потреби</h1>
+                <p>Фільтруйте за класом, предметами, власним діапазоном ціни та кількістю учнів, яких викладач приймає на занятті.</p>
+              </div>
+              <div class="teacher-banner">
+                <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/logo.png" alt="" width="44" height="44" style="width:44px;height:44px">
+                <div style="flex:1">
+                  <strong>Ви викладач?</strong>
+                  <small>Додайте анкету — і учні знайдуть вас у каталозі.</small>
+                </div>
+                <button type="button" class="btn btn--accent btn--sm" data-view-link="cabinet" data-auth-mode="register" data-auth-role="teacher" data-cab-tab="anketa" aria-current="page">Додати анкету</button>
+              </div>
+            </div>
+            <div class="search-bar">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              <label for="catSearch" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Пошук викладача</label>
+              <input type="search" id="catSearch" placeholder="Ім'я викладача, предмет або ключове слово" autocomplete="off">
+            </div>
+          </div>
+        </section>
+        <section class="catalog">
+          <div class="container" id="catalogRoot">
+      <div class="catalog__layout">
+        <aside class="filters-panel" id="filtersPanel" aria-label="Фільтри каталогу">
+          <div class="filters-panel__head">
+            <h2>Фільтри</h2>
+            <button type="button" class="link-btn" id="catReset">Скинути все</button>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-group__title" id="lblGrade">Клас учня</span>
+            <div class="grade-picker" role="group" aria-labelledby="lblGrade" id="catGrades">
+              <button type="button" class="grade-btn grade-btn--all" data-grade="" aria-pressed="false">Будь-який клас</button>
+              <button type="button" class="grade-btn" data-grade="1" aria-pressed="false" aria-label="1 клас">1</button><button type="button" class="grade-btn" data-grade="2" aria-pressed="false" aria-label="2 клас">2</button><button type="button" class="grade-btn" data-grade="3" aria-pressed="false" aria-label="3 клас">3</button><button type="button" class="grade-btn" data-grade="4" aria-pressed="false" aria-label="4 клас">4</button><button type="button" class="grade-btn" data-grade="5" aria-pressed="false" aria-label="5 клас">5</button><button type="button" class="grade-btn" data-grade="6" aria-pressed="true" aria-label="6 клас">6</button><button type="button" class="grade-btn" data-grade="7" aria-pressed="false" aria-label="7 клас">7</button><button type="button" class="grade-btn" data-grade="8" aria-pressed="false" aria-label="8 клас">8</button><button type="button" class="grade-btn" data-grade="9" aria-pressed="false" aria-label="9 клас">9</button><button type="button" class="grade-btn" data-grade="10" aria-pressed="false" aria-label="10 клас">10</button><button type="button" class="grade-btn" data-grade="11" aria-pressed="false" aria-label="11 клас">11</button>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-group__title" id="lblSubjects">Предмети</span>
+            <p class="filter-group__hint">Можна обрати кілька — покажемо викладачів хоча б з одного з них.</p>
+            <div class="check-chips" role="group" aria-labelledby="lblSubjects" id="catSubjects">
+              <label class="check-chip"><input type="checkbox" value="Математика"><span>Математика</span></label><label class="check-chip"><input type="checkbox" value="Українська мова"><span>Українська мова</span></label><label class="check-chip"><input type="checkbox" value="Англійська мова"><span>Англійська мова</span></label><label class="check-chip"><input type="checkbox" value="Історія України"><span>Історія України</span></label><label class="check-chip"><input type="checkbox" value="Фізика"><span>Фізика</span></label><label class="check-chip"><input type="checkbox" value="Хімія"><span>Хімія</span></label><label class="check-chip"><input type="checkbox" value="Біологія"><span>Біологія</span></label><label class="check-chip"><input type="checkbox" value="Географія"><span>Географія</span></label><label class="check-chip"><input type="checkbox" value="Інформатика"><span>Інформатика</span></label><label class="check-chip"><input type="checkbox" value="Підготовка до НМТ"><span>Підготовка до НМТ</span></label>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-group__title" id="lblPrice">Ціна за заняття</span>
+            <div class="range-inputs" role="group" aria-labelledby="lblPrice">
+              <div class="num-field"><input type="number" inputmode="numeric" min="0" step="10" placeholder="Від" id="catPriceMin" aria-label="Ціна від, гривень"><span>₴</span></div>
+              <span class="range-inputs__sep" aria-hidden="true">—</span>
+              <div class="num-field"><input type="number" inputmode="numeric" min="0" step="10" placeholder="До" id="catPriceMax" aria-label="Ціна до, гривень"><span>₴</span></div>
+            </div>
+            <div class="quick-row" aria-label="Швидкий вибір ціни">
+              <button type="button" data-price="0-400">до 400</button>
+              <button type="button" data-price="400-600">400–600</button>
+              <button type="button" data-price="600-">від 600</button>
+            </div>
+            <p class="filter-group__warn" id="priceWarn" hidden="">Значення «від» більше за «до».</p>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-group__title" id="lblStudents">Скільки учнів приймає викладач</span>
+            <p class="filter-group__hint">Кількість учнів на одному занятті: 1 — індивідуально, більше — міні-група.</p>
+            <div class="range-inputs" role="group" aria-labelledby="lblStudents">
+              <div class="num-field"><input type="number" inputmode="numeric" min="1" max="30" placeholder="Від" id="catStMin" aria-label="Кількість учнів від"><span>уч.</span></div>
+              <span class="range-inputs__sep" aria-hidden="true">—</span>
+              <div class="num-field"><input type="number" inputmode="numeric" min="1" max="30" placeholder="До" id="catStMax" aria-label="Кількість учнів до"><span>уч.</span></div>
+            </div>
+            <div class="quick-row" aria-label="Швидкий вибір кількості учнів">
+              <button type="button" data-st="1-1">Індивідуально</button>
+              <button type="button" data-st="2-5">Група 2–5</button>
+              <button type="button" data-st="6-">6+</button>
+            </div>
+            <p class="filter-group__warn" id="stWarn" hidden="">Значення «від» більше за «до».</p>
+          </div>
+
+          <div class="filter-group">
+            <label class="filter-group__title" for="catFormat">Формат</label>
+            <select class="select-sm" id="catFormat">
+              <option value="all">Будь-який</option>
+              <option value="Онлайн">Онлайн</option>
+              <option value="Офлайн">Офлайн</option>
+            </select>
+          </div>
+
+          <div class="filter-group">
+            <label class="filter-group__title" for="catRating">Рейтинг</label>
+            <select class="select-sm" id="catRating">
+              <option value="all">Будь-який (включно з новими)</option>
+              <option value="4.5">від 4.5</option>
+              <option value="4.8">від 4.8</option>
+            </select>
+          </div>
+        </aside>
+
+        <div class="catalog__results">
+          <div class="catalog__toolbar">
+            <div class="catalog__count" id="catCount" aria-live="polite">Знайдено 8 репетиторів<small>з 11 у каталозі</small></div>
+            <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+              <button type="button" class="btn btn--ghost btn--sm filters-toggle" id="filtersToggle" aria-expanded="false" aria-controls="filtersPanel">Фільтри (1)</button>
+              <label class="catalog__sort" for="catSort">Сортування
+                <select class="select-sm" id="catSort">
+                  <option value="default">За замовчуванням</option>
+                  <option value="price-asc">Спочатку найдешевші</option>
+                  <option value="price-desc">Спочатку найдорожчі</option>
+                  <option value="rating">За рейтингом</option>
+                </select>
+              </label>
+            </div>
+          </div>
+          <div class="active-tags" id="catTags"><span class="active-tag">6 клас<button type="button" data-remove-filter="grade" aria-label="Прибрати фільтр 6 клас">×</button></span></div>
+          <div class="catalog-grid" id="catGrid">
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t5905753.jpg" alt="Олена Коваленко — Математика" loading="lazy" class="">
+      <span class="tutor-card__price">550 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="1" aria-pressed="false" aria-label="Додати до обраних: Олена Коваленко"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Олена Коваленко</h3>
+      <span class="tutor-card__subject">Математика · Підготовка до НМТ</span>
+      <span class="tutor-card__exp">12 років досвіду · 5–11 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 4 учнів на занятті · Онлайн / Офлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>4.9</small></span><small>184 відгуків</small></div>
+      <p class="tutor-card__desc">Кандидат фізико-математичних наук, готує до НМТ на 180+ балів.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="1">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Математика" data-booking-tutor="1">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t8423069.jpg" alt="Ірина Шевченко — Українська мова" loading="lazy" class="">
+      <span class="tutor-card__price">450 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="2" aria-pressed="false" aria-label="Додати до обраних: Ірина Шевченко"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Ірина Шевченко</h3>
+      <span class="tutor-card__subject">Українська мова · Підготовка до НМТ</span>
+      <span class="tutor-card__exp">9 років досвіду · 4–11 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 6 учнів на занятті · Онлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>4.8</small></span><small>142 відгуків</small></div>
+      <p class="tutor-card__desc">Викладач-методист, експерт ЗНО з української мови та літератури.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="2">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Українська мова" data-booking-tutor="2">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t6981004.jpg" alt="Анна Ткаченко — Англійська мова" loading="lazy" class="">
+      <span class="tutor-card__price">500 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="4" aria-pressed="false" aria-label="Додати до обраних: Анна Ткаченко"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Анна Ткаченко</h3>
+      <span class="tutor-card__subject">Англійська мова</span>
+      <span class="tutor-card__exp">8 років досвіду · 1–11 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 8 учнів на занятті · Онлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>5.0</small></span><small>167 відгуків</small></div>
+      <p class="tutor-card__desc">Сертифікований викладач (CELTA), розмовний клуб та підготовка до іспитів.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="4">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Англійська мова" data-booking-tutor="4">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t8617973.jpg" alt="Сергій Мельник — Історія України" loading="lazy" class="">
+      <span class="tutor-card__price">480 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="5" aria-pressed="false" aria-label="Додати до обраних: Сергій Мельник"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Сергій Мельник</h3>
+      <span class="tutor-card__subject">Історія України · Підготовка до НМТ</span>
+      <span class="tutor-card__exp">11 років досвіду · 6–11 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 10 учнів на занятті · Онлайн / Офлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>4.7</small></span><small>98 відгуків</small></div>
+      <p class="tutor-card__desc">Історик, автор онлайн-курсу з підготовки до НМТ з історії України.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="5">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Історія України" data-booking-tutor="5">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t6325958.jpg" alt="Олександр Гончар — Біологія" loading="lazy" class="">
+      <span class="tutor-card__price">560 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="7" aria-pressed="false" aria-label="Додати до обраних: Олександр Гончар"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Олександр Гончар</h3>
+      <span class="tutor-card__subject">Біологія · Підготовка до НМТ</span>
+      <span class="tutor-card__exp">13 років досвіду · 6–11 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 5 учнів на занятті · Онлайн / Офлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>4.9</small></span><small>156 відгуків</small></div>
+      <p class="tutor-card__desc">Біолог, наставник майбутніх медиків, готує до НМТ з біології.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="7">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Біологія" data-booking-tutor="7">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t5905899.jpg" alt="Вікторія Мороз — Математика" loading="lazy" class="">
+      <span class="tutor-card__price">380 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="8" aria-pressed="false" aria-label="Додати до обраних: Вікторія Мороз"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Вікторія Мороз</h3>
+      <span class="tutor-card__subject">Математика</span>
+      <span class="tutor-card__exp">7 років досвіду · 1–6 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Індивідуально (1 учень) · Офлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>4.8</small></span><small>89 відгуків</small></div>
+      <p class="tutor-card__desc">Спеціаліст з початкової освіти, навчає математики через гру.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="8">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Математика" data-booking-tutor="8">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t5212361.jpg" alt="Андрій Поліщук — Інформатика" loading="lazy" class="">
+      <span class="tutor-card__price">580 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="9" aria-pressed="false" aria-label="Додати до обраних: Андрій Поліщук"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Андрій Поліщук</h3>
+      <span class="tutor-card__subject">Інформатика · Математика</span>
+      <span class="tutor-card__exp">9 років досвіду · 5–11 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 4 учнів на занятті · Онлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>4.9</small></span><small>134 відгуків</small></div>
+      <p class="tutor-card__desc">Програміст-практик, навчає Python та основ алгоритміки з нуля.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="9">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Інформатика" data-booking-tutor="9">Записатися</button>
+      </div>
+    </div>
+  </article>
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t6981004.jpg" alt="Наталія Савченко — Українська мова" loading="lazy" class="">
+      <span class="tutor-card__price">420 ₴ <small>/ заняття</small></span>
+      
+      <button class="fav-btn " data-fav="10" aria-pressed="false" aria-label="Додати до обраних: Наталія Савченко"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"></path></svg></button>
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Наталія Савченко</h3>
+      <span class="tutor-card__subject">Українська мова</span>
+      <span class="tutor-card__exp">14 років досвіду · 1–6 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Індивідуально (1 учень) · Онлайн / Офлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__stars">★★★★★<small>5.0</small></span><small>178 відгуків</small></div>
+      <p class="tutor-card__desc">Логопед-практик і вчитель молодших класів, ставить мовлення та письмо.</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="10">Детальніше</button>
+        <button class="btn btn--accent" data-open-booking="" data-booking-subject="Українська мова" data-booking-tutor="10">Записатися</button>
+      </div>
+    </div>
+  </article></div>
+        </div>
+      </div></div>
+        </section>
+      </div>
+
+      <!-- CABINET VIEW -->
+      <div id="cabinetView">
+        <section class="page-top" aria-labelledby="cabTitle">
+          <div class="container">
+            <nav class="breadcrumbs" aria-label="Навігаційний ланцюжок">
+              <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#hero" data-nav="" style="color:var(--blue-600);font-weight:600;text-decoration:none">Головна</a>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">Кабінет</span>
+            </nav>
+            <h1 id="cabTitle">Кабінет викладача</h1>
+            <p id="cabSubtitle">Керуйте анкетою в каталозі та відповідайте на заявки учнів.</p>
+          </div>
+        </section>
+        <section class="cabinet">
+          <div class="container" id="cabinetRoot">
+      <div class="cabinet__layout">
+        <aside class="cab-side">
+          <div class="cab-user">
+            <span class="avatar" aria-hidden="true">ОП</span>
+            <div>
+              <strong>Олена прокоп</strong>
+              <small>vkalamash@gmail.com</small><br>
+              <span class="role-pill role-pill--teacher">Викладач</span>
+            </div>
+          </div>
+          <div class="cab-tabs" role="tablist" aria-label="Розділи кабінету">
+            <button type="button" class="cab-tab" role="tab" aria-selected="true" data-cab-tab-btn="anketa"><span>Моя анкета</span></button><button type="button" class="cab-tab" role="tab" aria-selected="false" data-cab-tab-btn="requests"><span>Заявки учнів</span></button><button type="button" class="cab-tab" role="tab" aria-selected="false" data-cab-tab-btn="profile"><span>Профіль</span></button>
+          </div>
+          <button type="button" class="btn btn--ghost btn--sm btn--full" data-logout="">Вийти</button>
+        </aside>
+        <div class="cab-main">
+          <div class="cab-card">
+            <div class="cab-card__head">
+              <div><h2>Моя анкета</h2><p>Так вашу картку бачать учні в каталозі.</p></div>
+            </div>
+            <div class="anketa-preview">
+              
+  <article class="tutor-card">
+    <div class="tutor-card__photo">
+      <div class="initials-photo" role="img" aria-label="Олена прокоп">ОП</div>
+      <span class="tutor-card__price">500 ₴ <small>/ заняття</small></span>
+      <span class="tutor-card__badge">Нова анкета</span>
+      
+    </div>
+    <div class="tutor-card__body">
+      <h3 class="tutor-card__name">Олена прокоп</h3>
+      <span class="tutor-card__subject">Математика</span>
+      <span class="tutor-card__exp">35 років досвіду · 1–4 класи</span>
+      <span class="tutor-card__exp tutor-card__students"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"></path></svg>Від 1 до 10 учнів на занятті · Онлайн</span>
+      <div class="tutor-card__meta"><span class="tutor-card__new">Новий викладач</span><small>ще немає відгуків</small></div>
+      <p class="tutor-card__desc">авапаппарпар</p>
+      <div class="tutor-card__actions">
+        <button class="btn btn--ghost" data-tutor-details="p-mx9c0qk5x65pl8">Детальніше</button>
+        <button class="btn btn--accent" disabled="">Записатися</button>
+      </div>
+    </div>
+  </article>
+              <div class="anketa-preview__info">
+                <div class="publish-state"><span class="publish-dot " aria-hidden="true"></span>Опубліковано в каталозі</div>
+                <div class="cab-stats" style="grid-template-columns:1fr 1fr">
+                  <div class="cab-stat"><strong>0</strong><span>усього заявок</span></div>
+                  <div class="cab-stat"><strong>0</strong><span>підтверджено</span></div>
+                </div>
+                <div class="tutor-modal__tags">
+                  <span class="tutor-modal__tag">Математика</span>
+                  <span class="tutor-modal__tag">1–4 класи</span>
+                  <span class="tutor-modal__tag">Від 1 до 10 учнів на занятті</span>
+                </div>
+                <p style="font-size:.85rem;color:var(--ink-500)">Оновлено 4 грудня о 20:43</p>
+                <div class="anketa-preview__actions">
+                  <button type="button" class="btn btn--accent btn--sm" data-edit-anketa="">Редагувати анкету</button>
+                  <button type="button" class="btn btn--ghost btn--sm" data-toggle-publish="">Приховати з каталогу</button>
+                  <button type="button" class="btn btn--outline btn--sm" data-view-in-catalog="">Переглянути в каталозі</button>
+                </div>
+              </div>
+            </div>
+          </div></div>
+      </div></div>
+        </section>
+      </div>
+    </main>
+
+    <!-- CONTACTS + FOOTER -->
+    <footer class="footer" id="contacts">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#hero" class="logo logo--light" data-nav="" aria-label="EduSpace — на головну">
+            <img class="logo__img" src="./EduSpace — освітня платформа пошуку репетиторів2_files/logo.png" alt="" width="42" height="42">
+            Edu<span>Space</span>
+          </a>
+          <p>Освітня платформа для пошуку репетиторів з усіх шкільних предметів. Індивідуальні заняття онлайн та офлайн для учнів 1–11 класів.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Навігація</h4>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#catalog" data-view-link="catalog">Каталог</a>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#subjects" data-nav="">Предмети</a>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#grades" data-nav="">Класи</a>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#tutors" data-nav="">Репетитори</a>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#reviews" data-nav="">Відгуки</a>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#booking" data-nav="">Записатися</a>
+        </div>
+        <div class="footer__col">
+          <h4>Кабінет</h4>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#cabinet" data-view-link="cabinet" data-auth-mode="login" aria-current="page">Увійти</a>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#cabinet" data-view-link="cabinet" data-auth-mode="register" data-auth-role="student" aria-current="page">Кабінет учня</a>
+          <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#cabinet" data-view-link="cabinet" data-auth-mode="register" data-auth-role="teacher" data-cab-tab="anketa" aria-current="page">Додати анкету викладача</a>
+          <h4 style="margin-top:12px">Контакти</h4>
+          <a href="tel:+380991234567">+38 (099) 123-45-67</a>
+          <a href="mailto:hello@eduspace.ua">hello@eduspace.ua</a>
+          <span>Пн–Сб: 9:00–20:00</span>
+        </div>
+        <div class="footer__col">
+          <h4>Соцмережі</h4>
+          <div class="footer__social">
+            <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+            <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+            <a href="https://eduspace-887b1e002a-maksimkalamash2022-9406.vercel.app/#" aria-label="Telegram"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M21.9 4.6 18.9 19c-.2 1-0.8 1.2-1.7 0.8l-4.6-3.4-2.2 2.1c-0.3 0.3-0.5 0.5-0.9 0.5l0.3-4.4L17.8 7c0.4-0.3-0.1-0.5-0.6-0.2L7.4 13.3 3 11.9c-1-0.3-1-1 0.2-1.4l17.3-6.7c0.8-0.3 1.5 0.2 1.4 0.8z"></path></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <p>© 2026 EduSpace. Усі права захищено. Демонстраційний сайт: телефони, email та відгуки є прикладами.</p>
+      </div>
+    </footer>
+
+    <!-- MODALS -->
+    <div class="modal" id="tutorModal" aria-hidden="true">
+      <div class="modal__overlay" data-modal-close=""></div>
+      <div class="modal__dialog" role="dialog" aria-modal="true" aria-label="Профіль репетитора">
+        <button class="modal__close" data-modal-close="" aria-label="Закрити">×</button>
+        <div class="modal__body" id="tutorModalBody"></div>
+      </div>
+    </div>
+
+    <div class="modal" id="subjectsModal" aria-hidden="true">
+      <div class="modal__overlay" data-modal-close=""></div>
+      <div class="modal__dialog" role="dialog" aria-modal="true" aria-label="Предмети для вікової групи">
+        <button class="modal__close" data-modal-close="" aria-label="Закрити">×</button>
+        <div class="modal__body" id="subjectsModalBody"></div>
+      </div>
+    </div>
+
+    <div class="modal" id="bookingModal" aria-hidden="true">
+      <div class="modal__overlay" data-modal-close=""></div>
+      <div class="modal__dialog modal__dialog--sm" role="dialog" aria-modal="true" aria-label="Записатися на заняття">
+        <button class="modal__close" data-modal-close="" aria-label="Закрити">×</button>
+        <div class="modal__body modal__body--compact">
+          <h3 class="booking-modal__title">Записатися на заняття</h3>
+          <p class="booking-modal__hint">Залишіть заявку — менеджер підтвердить заняття та відповість на запитання.</p>
+          <div class="booking-modal__tutor" id="mTutorBox"><img src="./EduSpace — освітня платформа пошуку репетиторів2_files/t8423069.jpg" alt=""><div><small>Викладач</small><br><strong>Ірина Шевченко</strong> · 450 ₴</div></div>
+          <form class="booking-form" id="bookingFormModal" novalidate="">
+            <input type="hidden" name="tutorId" value="2">
+            <div class="form-field">
+              <label for="mName">Ім'я *</label>
+              <input type="text" id="mName" name="name" placeholder="Ваше ім'я" required="">
+              <span class="form-error" data-error-for="name"></span>
+            </div>
+            <div class="form-field">
+              <label for="mPhone">Номер телефону *</label>
+              <input type="tel" id="mPhone" name="phone" placeholder="+380 XX XXX XX XX" required="">
+              <span class="form-error" data-error-for="phone"></span>
+            </div>
+            <div class="form-field">
+              <label for="mSubject">Предмет *</label>
+              <select id="mSubject" name="subject" required=""><option value="">Оберіть предмет</option><option value="Математика">Математика</option><option value="Українська мова">Українська мова</option><option value="Англійська мова">Англійська мова</option><option value="Історія України">Історія України</option><option value="Фізика">Фізика</option><option value="Хімія">Хімія</option><option value="Біологія">Біологія</option><option value="Географія">Географія</option><option value="Інформатика">Інформатика</option><option value="Підготовка до НМТ">Підготовка до НМТ</option></select>
+              <span class="form-error" data-error-for="subject"></span>
+            </div>
+            <button type="submit" class="btn btn--accent btn--full">Відправити заявку</button>
+            <p class="form-success" id="formSuccessModal" hidden="">Дякуємо! Заявку збережено — статус можна відстежувати у вашому кабінеті.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">Анкету опубліковано в каталозі</div>
+
+    <script src="./EduSpace — освітня платформа пошуку репетиторів2_files/app.js.Без названия"></script>
+  
+
+</body></html>
